@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: bisque;
+    font-family: Arial, sans-serif;
+}
+/* class ke liye css file me har bar (.) ka use kiya jata hai */
+.next{
+    color: blue;
+    text-align: center;
+    font-weight: bold;
+}

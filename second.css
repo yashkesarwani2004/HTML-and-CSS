@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: #6bb4a3;
+    font-family: Arial, sans-serif;
+    /* ye niche ke teen line iss liye yaha likha hai kyuki div ko bich me karna hai to body me likhna hoga perent me likha jata hai */
+    display: flex; /*bina iske niche ke dono kaam nahi karega*/
+    align-items: center; /* ye height ko dekh kar center karta hai */
+    justify-content: center; /* ye width ko dekh kar center karta hai */
+}
+
+div{
+    /* jo common ho dono div me usko yaha likh sakte ho */
+    width: 40%; 
+    height: 40%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size:xx-large;
+    display: flex; 
+    /* yaha bhi parent ke liye likha hai to ye dono div ke bich me center karega */ 
+    text-align: center; /* ye text ko center karta hai */
+    align-items: center; 
+    justify-content: center;
+}
+/* isko hi ids kahte hai jab aap ek se jada div use kare aur usko id bana de to vo ids hota hai */
+#box1{
+    background-color: #ca56a19e;
+}
+
+#box2{
+    background-color: #cd2854;
+}

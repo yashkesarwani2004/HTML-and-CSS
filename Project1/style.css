@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.shape{
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+#circle{
+    border-radius: 50%;
+}
+/* hover use karte hai jab corser aata ha to color dikhe tab  */
+#circle:hover{
+    background-color: red;
+}
+#diamond{
+    /* transform rotate use karte hai rotate ke liye  */
+    transform: rotate(45deg);
+    margin-top: 50px;
+    height: 141px;
+    width: 141px;
+    /* ye use karte hai div ko left right uper niche ke liye phele x fir y axis  */
+    translate: 40px
+}
+#diamond h2{
+    transform: rotate(-45deg);
+}
+#diamond:hover{
+    background-color: green;
+}
+#square:hover{
+    background-color: blue;
+}
